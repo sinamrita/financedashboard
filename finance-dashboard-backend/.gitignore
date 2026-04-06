@@ -1,0 +1,4 @@
+node_modules/
+.env
+data/finance.db
+npm-debug.log*
